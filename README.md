@@ -3,7 +3,7 @@
 A curated collection of modern sales software tools for startups and scaleups. This directory focuses on the next generation of tools,
 not enterprise market leaders.
 
-![Sales Software Directory Screenshot](/placeholder.svg?height=400&width=800)
+![Sales Software Directory Screenshot](https://imagedelivery.net/3B3AWuP94-S3Ro5eEac6JA/96450208-0bf5-4b36-8b26-cb74badf4000/public)
 
 ## About This Directory
 
