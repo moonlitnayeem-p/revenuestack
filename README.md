@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sales Software Directory
 
-## Getting Started
+A curated collection of modern sales software tools for startups and scaleups. This directory focuses on the next generation of tools,
+not enterprise market leaders.
 
-First, run the development server:
+![Sales Software Directory Screenshot](/placeholder.svg?height=400&width=800)
+
+## About This Directory
+
+This is a subjective list of tools that we believe startups and scaleups should consider when choosing software for their revenue teams. The goal is to make it easier for growing companies to identify useful tools without getting lost in the noise of enterprise solutions that may not fit their needs or budget.
+
+### Key Principles
+
+- **Subjective Curation**: This is not an exhaustive list of all available tools, but rather a curated selection based on our experience and research.
+- **Startup & Scaleup Focus**: We prioritize tools that work well for growing companies, not just enterprise solutions.
+- **No Paid Placements**: List entries cannot be purchased. Tools are included based on merit alone.
+- **Community-Driven**: This is a public directory where everyone is welcome to contribute.
+- **Transparency**: Sponsored entries (if any) will be explicitly marked as such.
+
+## Categories
+
+The directory currently includes the following categories:
+
+- AI Sales Automation
+- Revenue Intelligence
+- Data Enrichment
+- Conversational AI & Insights
+- CRM
+- Prospecting
+- Lead Scoring
+- Other
+
+## Contributing
+
+We welcome contributions from everyone! If you know of a great sales tool that should be included in this directory, please submit a PR.
+
+### How to Submit a PR (Pull Request)
+
+#### 1. Fork the Repository
+
+1. Click the "Fork" button at the top right of this repository page
+2. This will create a copy of the repository in your GitHub account
+
+#### 2. Clone Your Fork
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/YOUR-USERNAME/sales-software-directory.git
+cd sales-software-directory
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Support
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This directory is provided by [pipe0.com](https://pipe0.com). A clay-like API for data enrichment.

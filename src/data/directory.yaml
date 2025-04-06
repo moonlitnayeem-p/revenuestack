@@ -1,0 +1,369 @@
+categories:
+  - name: AI-Powered Sales Automation
+    description: Tools that leverage artificial intelligence to automate sales processes like outreach, lead scoring, and meeting scheduling.
+    slug: ai-powered-sales-automation
+    order: 1
+
+  - name: Revenue Intelligence
+    description: AI-driven platforms that analyze sales data to provide actionable insights and optimize revenue performance.
+    slug: revenue-intelligence
+    order: 2
+
+  - name: Data Enrichment
+    description: Solutions that enhance customer and prospect data with real-time updates and enriched profiles for better targeting.
+    slug: data-enrichment
+    order: 3
+
+  - name: Conversational AI & Insights
+    description: AI-powered tools that analyze sales conversations and provide insights to improve outcomes and coaching.
+    slug: conversational-ai-insights
+    order: 4
+
+  - name: Predictive Sales Analytics
+    description: Tools using machine learning to forecast trends, prioritize leads, and optimize sales strategies.
+    slug: predictive-sales-analytics
+    order: 5
+
+  - name: Sales Engagement Orchestration
+    description: Platforms that coordinate multi-channel outreach with personalized workflows to maximize engagement.
+    slug: sales-engagement-orchestration
+    order: 6
+
+  - name: Account-Based Revenue (ABR) Tools
+    description: Solutions tailored for targeting high-value accounts with aligned sales and marketing efforts.
+    slug: account-based-revenue
+    order: 7
+
+  - name: Real-Time Pipeline Optimization
+    description: Tools offering live pipeline visibility and actionable suggestions to accelerate deal closure.
+    slug: real-time-pipeline-optimization
+    order: 8
+
+  - name: Customer Success Intelligence
+    description: Platforms that monitor customer health, predict churn, and identify upsell opportunities.
+    slug: customer-success-intelligence
+    order: 9
+
+  - name: Dynamic Pricing & Quoting
+    description: AI-driven tools that optimize pricing strategies and streamline quote generation.
+    slug: dynamic-pricing-quoting
+    order: 10
+
+tools:
+  # AI-Powered Sales Automation
+  - name: Lemlist
+    category: AI-Powered Sales Automation
+    link: https://lemlist.com
+    logo: https://logo.clearbit.com/lemlist.com
+    description: Multichannel outreach with AI-personalized emails and LinkedIn automation for startups.
+    freePlan: false
+    priceStartsAt: 59
+    startUps: true
+    scaleUps: true
+    order: 1
+
+  - name: Outplay
+    category: AI-Powered Sales Automation
+    link: https://outplayhq.com
+    logo: https://logo.clearbit.com/outplayhq.com
+    description: AI-driven sequences and call tracking for outbound sales teams.
+    freePlan: false
+    priceStartsAt: 79
+    startUps: true
+    scaleUps: true
+    order: 2
+
+  - name: Amplemarket
+    category: AI-Powered Sales Automation
+    link: https://amplemarket.com
+    logo: https://logo.clearbit.com/amplemarket.com
+    description: AI-powered lead gen and outreach with intent signals.
+    freePlan: false
+    priceStartsAt: 50
+    startUps: true
+    scaleUps: true
+    order: 3
+
+  - name: Regie.ai
+    category: AI-Powered Sales Automation
+    link: https://regie.ai
+    logo: https://logo.clearbit.com/regie.ai
+    description: Automates content creation and outreach with AI for SDRs.
+    freePlan: false
+    priceStartsAt: 59
+    startUps: true
+    scaleUps: true
+    order: 4
+
+  - name: Seamless.AI
+    category: AI-Powered Sales Automation
+    link: https://seamless.ai
+    logo: https://logo.clearbit.com/seamless.ai
+    description: Real-time lead enrichment and outreach automation.
+    freePlan: true
+    priceStartsAt: 147
+    startUps: true
+    scaleUps: true
+    order: 5
+
+  # Revenue Intelligence
+  - name: SetSail
+    category: Revenue Intelligence
+    link: https://setsail.co
+    logo: https://logo.clearbit.com/setsail.co
+    description: AI insights for deal tracking and sales behavior analysis.
+    freePlan: false
+    priceStartsAt: 75
+    startUps: true
+    scaleUps: true
+    order: 1
+
+  - name: People.ai
+    category: Revenue Intelligence
+    link: https://people.ai
+    logo: https://logo.clearbit.com/people.ai
+    description: Captures sales activity for revenue insights and forecasting.
+    freePlan: false
+    priceStartsAt: 100
+    startUps: false
+    scaleUps: true
+    order: 2
+
+  - name: Clari
+    category: Revenue Intelligence
+    link: https://clari.com
+    logo: https://logo.clearbit.com/clari.com
+    description: Revenue operations platform with AI-driven insights.
+    freePlan: false
+    priceStartsAt: 80
+    startUps: false
+    scaleUps: true
+    order: 3
+
+  - name: Gong
+    category: Revenue Intelligence
+    link: https://gong.io
+    logo: https://logo.clearbit.com/gong.io
+    description: Analyzes customer interactions to boost revenue outcomes.
+    freePlan: false
+    priceStartsAt: 100
+    startUps: false
+    scaleUps: true
+    order: 4
+
+  # Data Enrichment
+  - name: Clearbit
+    category: Data Enrichment
+    link: https://clearbit.com
+    logo: https://logo.clearbit.com/clearbit.com
+    description: Enriches B2B data for better targeting and personalization.
+    freePlan: false
+    priceStartsAt: 99
+    startUps: true
+    scaleUps: true
+    order: 1
+
+  - name: Lusha
+    category: Data Enrichment
+    link: https://lusha.com
+    logo: https://logo.clearbit.com/lusha.com
+    description: Provides accurate B2B contact and company data.
+    freePlan: true
+    priceStartsAt: 39
+    startUps: true
+    scaleUps: true
+    order: 2
+
+  - name: Apollo
+    category: Data Enrichment
+    link: https://apollo.io
+    logo: https://logo.clearbit.com/apollo.io
+    description: Combines data enrichment with sales engagement.
+    freePlan: true
+    priceStartsAt: 49
+    startUps: true
+    scaleUps: true
+    order: 3
+
+  - name: ZoomInfo Lite
+    category: Data Enrichment
+    link: https://zoominfo.com
+    logo: https://logo.clearbit.com/zoominfo.com
+    description: B2B database for startups with lighter plans.
+    freePlan: false
+    priceStartsAt: 99
+    startUps: true
+    scaleUps: true
+    order: 4
+
+  # Conversational AI & Insights
+  - name: Drift
+    category: Conversational AI & Insights
+    link: https://drift.com
+    logo: https://logo.clearbit.com/drift.com
+    description: Real-time chatbots and conversational insights for sales.
+    freePlan: true
+    priceStartsAt: 40
+    startUps: true
+    scaleUps: true
+    order: 1
+
+  - name: Chorus.ai
+    category: Conversational AI & Insights
+    link: https://chorus.ai
+    logo: https://logo.clearbit.com/chorus.ai
+    description: Analyzes sales calls for actionable insights.
+    freePlan: false
+    priceStartsAt: 95
+    startUps: true
+    scaleUps: true
+    order: 2
+
+  - name: Fireflies.ai
+    category: Conversational AI & Insights
+    link: https://fireflies.ai
+    logo: https://logo.clearbit.com/fireflies.ai
+    description: AI meeting notes and conversation insights.
+    freePlan: true
+    priceStartsAt: 10
+    startUps: true
+    scaleUps: true
+    order: 3
+
+  # Predictive Sales Analytics
+  - name: MadKudu
+    category: Predictive Sales Analytics
+    link: https://madkudu.com
+    logo: https://logo.clearbit.com/madkudu.com
+    description: AI-powered lead scoring and predictive analytics.
+    freePlan: false
+    priceStartsAt: 500
+    startUps: false
+    scaleUps: true
+    order: 1
+
+  - name: Leadspace
+    category: Predictive Sales Analytics
+    link: https://leadspace.com
+    logo: https://logo.clearbit.com/leadspace.com
+    description: Predictive analytics for B2B lead prioritization.
+    freePlan: false
+    priceStartsAt: 100
+    startUps: true
+    scaleUps: true
+    order: 2
+
+  # Sales Engagement Orchestration
+  - name: Outreach
+    category: Sales Engagement Orchestration
+    link: https://outreach.io
+    logo: https://logo.clearbit.com/outreach.io
+    description: Multi-channel sales engagement with AI workflows.
+    freePlan: false
+    priceStartsAt: 100
+    startUps: true
+    scaleUps: true
+    order: 1
+
+  - name: Salesloft
+    category: Sales Engagement Orchestration
+    link: https://salesloft.com
+    logo: https://logo.clearbit.com/salesloft.com
+    description: Orchestrates personalized sales cadences.
+    freePlan: false
+    priceStartsAt: 100
+    startUps: true
+    scaleUps: true
+    order: 2
+
+  # Account-Based Revenue (ABR) Tools
+  - name: 6sense
+    category: Account-Based Revenue (ABR) Tools
+    link: https://6sense.com
+    logo: https://logo.clearbit.com/6sense.com
+    description: AI-driven ABR for targeting high-value accounts.
+    freePlan: false
+    priceStartsAt: 150
+    startUps: false
+    scaleUps: true
+    order: 1
+
+  - name: Terminus
+    category: Account-Based Revenue (ABR) Tools
+    link: https://terminus.com
+    logo: https://logo.clearbit.com/terminus.com
+    description: Account-based orchestration for sales and marketing.
+    freePlan: false
+    priceStartsAt: 95
+    startUps: true
+    scaleUps: true
+    order: 2
+
+  # Real-Time Pipeline Optimization
+  - name: Pipedrive
+    category: Real-Time Pipeline Optimization
+    link: https://pipedrive.com
+    logo: https://logo.clearbit.com/pipedrive.com
+    description: Simple pipeline management with real-time insights.
+    freePlan: false
+    priceStartsAt: 14
+    startUps: true
+    scaleUps: true
+    order: 1
+
+  - name: Clari
+    category: Real-Time Pipeline Optimization
+    link: https://clari.com
+    logo: https://logo.clearbit.com/clari.com
+    description: Real-time pipeline visibility and deal optimization.
+    freePlan: false
+    priceStartsAt: 80
+    startUps: false
+    scaleUps: true
+    order: 2
+
+  # Customer Success Intelligence
+  - name: Totango
+    category: Customer Success Intelligence
+    link: https://totango.com
+    logo: https://logo.clearbit.com/totango.com
+    description: Monitors customer health and drives retention.
+    freePlan: false
+    priceStartsAt: 99
+    startUps: true
+    scaleUps: true
+    order: 1
+
+  - name: Gainsight
+    category: Customer Success Intelligence
+    link: https://gainsight.com
+    logo: https://logo.clearbit.com/gainsight.com
+    description: Customer success platform with churn prediction.
+    freePlan: false
+    priceStartsAt: 150
+    startUps: false
+    scaleUps: true
+    order: 2
+
+  # Dynamic Pricing & Quoting
+  - name: PandaDoc
+    category: Dynamic Pricing & Quoting
+    link: https://pandadoc.com
+    logo: https://logo.clearbit.com/pandadoc.com
+    description: Streamlines quoting and e-signatures with pricing flexibility.
+    freePlan: true
+    priceStartsAt: 19
+    startUps: true
+    scaleUps: true
+    order: 1
+
+  - name: DealHub
+    category: Dynamic Pricing & Quoting
+    link: https://dealhub.io
+    logo: https://logo.clearbit.com/dealhub.io
+    description: AI-driven CPQ for dynamic pricing and quotes.
+    freePlan: false
+    priceStartsAt: 50
+    startUps: true
+    scaleUps: true
+    order: 2
