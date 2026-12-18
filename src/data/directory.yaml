@@ -367,3 +367,13 @@ tools:
     startUps: true
     scaleUps: true
     order: 2
+
+  - name: FairValid
+    category: Data Enrichment
+    link: https://fairvalid.com/
+    logo: https://fairvalid.com/brand/apple-touch-icon.png
+    github: https://github.com/moonlitnayeem/fairvalid-ai
+    description: Verify email addresses or CSV lists and find verified work emails with FairMatch; 300 shared free monthly credits and paid additional usage.
+    freePlan: true
+    startUps: true
+    scaleUps: true
